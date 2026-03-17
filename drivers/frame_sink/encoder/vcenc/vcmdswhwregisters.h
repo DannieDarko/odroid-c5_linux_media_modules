@@ -82,13 +82,16 @@ extern "C" {
 #include <linux/kernel.h>
 #include <linux/module.h>
 #endif
+#include <linux/io.h>
 
+typedef int i32;
+typedef unsigned int u32;
 #ifdef __FREERTOS__
 //ptr_t has been defined in base_type.h //Now the FreeRTOS mem need to support 64bit env
 #elif defined(__linux__)
 typedef int i32;
-typedef size_t ptr_t;
 #endif
+typedef size_t ptr_t;
 
 #undef PDEBUG /* undef it, just in case */
 #ifdef REGISTER_DEBUG

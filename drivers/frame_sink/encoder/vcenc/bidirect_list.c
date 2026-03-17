@@ -95,6 +95,8 @@
 #else //For other os
 //TODO...
 #endif
+#include <linux/vmalloc.h>
+#include <stddef.h>
 #include "bidirect_list.h"
 
 void init_bi_list(bi_list *list)
